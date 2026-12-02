@@ -43,7 +43,7 @@ One command only. If the user must choose, list each case with its own command.
 ```
 👉 NEXT STEP
 Run:    /<command>
-Where:  <folder, e.g. ~/Documents/CC/headerpath-app — "this folder" if unchanged>
+Where:  <folder, e.g. ~/Documents/CC/apps/headerpath-app — "this folder" if unchanged>
 Why:    <one short sentence>
 ```
 

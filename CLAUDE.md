@@ -11,7 +11,7 @@ Website-specific guidance. Read alongside the parent CLAUDE.md one level up.
 
 > **🔴 DEPLOY RULE — one writer, one direction: `dev` → PR → `main` → GitHub Pages.**
 >
-> Work on `dev`. `/ship` opens a PR to `main`; `/main` squash-merges, which runs
+> Work on `dev`. `/pr` opens a PR to `main`; `/main` squash-merges, which runs
 > `.github/workflows/deploy.yml` (GitHub Pages, custom domain via `public/CNAME`), then
 > hard-resets `dev` to `main`. **Never push to `main`.** The repo is **public** (free Pages);
 > never commit secrets. No per-branch previews — check on `localhost:4321` before `/main`.
@@ -249,7 +249,7 @@ taxonomy — see Content Collections.)
 - **Content files**: kebab-case `.md` / `.mdx` under `src/content/<type>/<locale>/`.
 - **Components**: PascalCase `.astro` (or `.tsx` for React islands).
 - **Imported brand assets**: `public/images/webflow/` (kebab-case; `int-*` for integration logos, person-name for headshots).
-- **Changelog entries**: `src/content/changelog/YYYY-wNN.md` — written by the `/changelog` skill in `headerpath-app` at the end of each release cycle, committed on `dev` here; `/ship` + `/main` publish it at `/changelog`.
+- **Changelog entries**: `src/content/changelog/YYYY-wNN.md` — written by the `/changelog` skill in `headerpath-app` at the end of each release cycle, committed on `dev` here; `/pr` + `/main` publish it at `/changelog`.
 
 ## Repo Structure
 
@@ -285,9 +285,9 @@ Keep the repo root to config + `CLAUDE.md` + `README.md`.
 
 ## Git Workflow
 
-- Work on `dev`. `/ship` → commit + push + PR to `main`. `/main` → squash-merge to `main` (GitHub Pages deploy), then hard-reset `dev` to `main`.
+- Work on `dev`. `/pr` → commit + push + PR to `main`. `/main` → squash-merge to `main` (GitHub Pages deploy), then hard-reset `dev` to `main`.
 - **Never push directly to `main`.** Never merge to `main` without an explicit `/main`.
-- **Every `/ship`**: move the tasks this branch ships to QA on the project board and open new tasks for follow-ups it surfaced (the `/ship` skill does this).
+- **Every `/pr`**: move the tasks this branch ships to QA on the project board and open new tasks for follow-ups it surfaced (the `/pr` skill does this).
 
 ## File Conventions
 
